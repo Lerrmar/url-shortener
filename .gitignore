@@ -1,0 +1,4 @@
+.env
+*.exe
+/url-shortener
+coverage.out

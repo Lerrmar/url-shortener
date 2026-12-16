@@ -1,0 +1,9 @@
+http_server:
+  address: "0.0.0.0:8082"
+  timeout: 4s
+  idle_timeout: 60s
+postgres:
+  host: localhost
+  port: 5432
+alias_length: 5
+# Логины, пароли и имя БД берутся из .env / окружения.
