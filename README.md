@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # URL Shortener
 
 Учебный HTTP-сервис сокращения ссылок на Go с PostgreSQL. Можно создать короткую ссылку, перейти по ней, изменить адрес или alias и удалить запись. За основу структуры взят [шаблон проекта](https://github.com/pavloging/go-pet-url-shortener).
@@ -10,7 +9,7 @@
 Клонируйте репозиторий (подставьте URL репозитория, в который загружен этот проект) или распакуйте архив и откройте каталог `url-shortener` в терминале.
 
 ```bash
-git clone <URL-репозитория> url-shortener
+git clone https://github.com/Lerrmar/url-shortener.git
 cd url-shortener
 cp .env.example .env
 docker compose up
@@ -152,6 +151,3 @@ Remove-Item Env:RUN_INTEGRATION_TESTS
 ```
 
 Тест проверяет создание, конфликт уникальности, редирект, изменение и удаление записи в реальной БД. Использует случайный тестовый alias и удаляет его после завершения. Приложение при этом отдельно запускать не нужно.
-=======
-# url-shortener
->>>>>>> 2d8dcab2ae94653039a1efaded4735d12495bf2f
